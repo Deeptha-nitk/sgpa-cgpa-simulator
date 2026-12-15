@@ -12,12 +12,12 @@
   - Python
 
 ## How to Run
-  1. Clone this repository :
+  1. Clone this repository:
      ```bash
      git clone https://github.com/Deeptha-nitk/sgpa-cgpa-simulator.git
      ```
   2. Open the project folder.
-  3. Run the Python file :
+  3. Run the Python file:
      ```bash
      python main.py
      ```
