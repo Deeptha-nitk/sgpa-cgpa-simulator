@@ -1,5 +1,5 @@
 # SGPA and CGPA Simulator
-------------------------------------------------------------------------------------------------------------------------------
+
 ## About the Project
   This is a simple Python project that helps students calculate their SGPA and CGPA.
 
