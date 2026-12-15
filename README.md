@@ -13,12 +13,12 @@
 
 ## How to Run
   1. Clone this repository :
-     ```
+     ```bash
      git clone https://github.com/Deeptha-nitk/sgpa-cgpa-simulator.git
      ```
   2. Open the project folder.
   3. Run the Python file :
-     ```
+     ```bash
      python main.py
      ```
   4. Follow the instructions displayed in the terminal and enter your course details.
