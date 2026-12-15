@@ -1,7 +1,6 @@
 --- SGPA and CGPA Simulator ---
 About the Project :
-  This is a simple Python Project that helps students to calculate their SGPA and CGPA.
-  I created this project as a 1st year B-Tech student while learning Python programming.
+  This is a simple Python project that helps students to calculate their SGPA and CGPA.
 
 Features :
   > SGPA calculation
@@ -19,7 +18,7 @@ How to Run :
      python main.py
   4. Follow the instructions displayed in the terminal and display your course details.
 
-What I learnt :
+What I learned :
   > Using Python functions to organise code.
   > Working with lists and dictionaries.
   > Using loops and conditional statements.
@@ -32,4 +31,4 @@ Future Improvements :
   > Add visual graphs to track academic performance.
 
 Project Objective :
-   As a B-Tech 1st year student I am learning Python and Software development.
+   As a B-Tech first-year student I am learning Python and Software development.
