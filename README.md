@@ -1,15 +1,15 @@
-## SGPA and CGPA Simulator
+# SGPA and CGPA Simulator
 ------------------------------------------------------------------------------------------------------------------------------
 ## About the Project
   This is a simple Python project that helps students to calculate their SGPA and CGPA.
 
 ## Features
-  > SGPA calculation
-  > CGPA calculation
-  > Simple and beginner-friendly program
+  - SGPA calculation
+  - CGPA calculation
+  - Simple and beginner-friendly program
 
 ## Technologies Used
-  > Python
+  - Python
 
 ## How to Run
   1. Clone this repository :
@@ -20,16 +20,16 @@
   4. Follow the instructions displayed in the terminal and display your course details.
 
 ## What I learned
-  > Using Python functions to organise code.
-  > Working with lists and dictionaries.
-  > Using loops and conditional statements.
-  > Applying mathematical formulas in Python.
-  > Taking user input and displaying calculated results.
+  - Using Python functions to organise code.
+  - Working with lists and dictionaries.
+  - Using loops and conditional statements.
+  - Applying mathematical formulas in Python.
+  - Taking user input and displaying calculated results.
 
 ## Future Improvements
-  > Add a graphical user interface.
-  > Store previous semester results.
-  > Add visual graphs to track academic performance.
+  - Add a graphical user interface.
+  - Store previous semester results.
+  - Add visual graphs to track academic performance.
 
 ## Project Objective
    As a B-Tech first-year student I am learning Python and Software development.
