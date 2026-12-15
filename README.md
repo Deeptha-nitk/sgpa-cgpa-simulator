@@ -16,12 +16,12 @@
      ```
      git clone https://github.com/Deeptha-nitk/sgpa-cgpa-simulator.git
      ```
-  3. Open the project folder.
-  4. Run the python file :
+  2. Open the project folder.
+  3. Run the Python file :
      ```
      python main.py
      ```
-  6. Follow the instructions displayed in the terminal and enter your course details.
+  4. Follow the instructions displayed in the terminal and enter your course details.
 
 ## What I Learned
   - Using Python functions to organise code.
@@ -36,4 +36,5 @@
   - Add visual graphs to track academic performance.
 
 ## Project Objective
-   This project was developed as part of my journey in learning Python programming and software development as a first-year      B.Tech student.
+   This project was developed as part of my journey in learning Python programming and software development as a first-year
+   B.Tech student.
